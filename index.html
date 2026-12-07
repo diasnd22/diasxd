@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dias XD — Official Creator Hub & Stream Schedule</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tone.js for subtle UI sound effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <!-- Custom Tailwind & Theme Variables -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        pinktheme: {
+                            50: 'var(--pink-50)',
+                            100: 'var(--pink-100)',
+                            200: 'var(--pink-200)',
+                            300: 'var(--pink-300)',
+                            400: 'var(--pink-400)',
+                            500: 'var(--pink-500)',
+                            600: 'var(--pink-600)',
+                            700: 'var(--pink-700)',
+                            800: 'var(--pink-800)',
+                            900: 'var(--pink-900)',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Dynamic Theme Variables */
+        :root, [data-theme="pastel"] {
+            --pink-50: #fff1f5;
+            --pink-100: #ffe4ec;
+            --pink-200: #fecdd9;
+            --pink-300: #fda4ba;
+            --pink-400: #fb7196;
+            --pink-500: #f43f72;
+            --pink-600: #e11d58;
+            --pink-700: #be1247;
+            --pink-800: #9f123f;
+            --pink-900: #88133b;
+            --bg-main: #fff5f8;
+            --bg-card: rgba(255, 255, 255, 0.82);
+            --bg-nav: rgba(255, 245, 248, 0.85);
+            --text-primary: #2d141e;
+            --text-secondary: #6e4555;
+            --border-color: rgba(244, 63, 114, 0.18);
+            --glow-shadow: 0 10px 30px -5px rgba(244, 63, 114, 0.2);
+        }
+
+        [data-theme="neon"] {
+            --pink-50: #fdf2f8;
+            --pink-100: #fce7f3;
+            --pink-200: #fbcfe8;
+            --pink-300: #f9a8d4;
+            --pink-400: #f472b6;
+            --pink-500: #ec4899;
+            --pink-600: #db2777;
+            --pink-700: #be185d;
+            --pink-800: #9d174d;
+            --pink-900: #831843;
+            --bg-main: #130714;
+            --bg-card: rgba(34, 14, 36, 0.85);
+            --bg-nav: rgba(19, 7, 20, 0.88);
+            --text-primary: #fdf2f8;
+            --text-secondary: #e2b8d0;
+            --border-color: rgba(236, 72, 153, 0.35);
+            --glow-shadow: 0 0 25px rgba(236, 72, 153, 0.35);
+        }
+
+        [data-theme="rosegold"] {
+            --pink-50: #fdf6f5;
+            --pink-100: #fbeae8;
+            --pink-200: #f6d5d1;
+            --pink-300: #eeb7b0;
+            --pink-400: #e28e84;
+            --pink-500: #d1685c;
+            --pink-600: #bc4e42;
+            --pink-700: #9d3e34;
+            --pink-800: #82362e;
+            --pink-900: #6c302a;
+            --bg-main: #fcf7f6;
+            --bg-card: rgba(255, 255, 255, 0.85);
+            --bg-nav: rgba(252, 247, 246, 0.88);
+            --text-primary: #361d1b;
+            --text-secondary: #75504c;
+            --border-color: rgba(209, 104, 92, 0.22);
+            --glow-shadow: 0 10px 30px -5px rgba(209, 104, 92, 0.22);
+        }
+
+        [data-theme="darkpink"] {
+            --pink-50: #fff0f6;
+            --pink-100: #ffdeeb;
+            --pink-200: #fcc2d7;
+            --pink-300: #faa2c1;
+            --pink-400: #f783ac;
+            --pink-500: #f06595;
+            --pink-600: #e64980;
+            --pink-700: #d6336c;
+            --pink-800: #c2255c;
+            --pink-900: #a61e4d;
+            --bg-main: #1b1016;
+            --bg-card: rgba(42, 24, 34, 0.85);
+            --bg-nav: rgba(27, 16, 22, 0.9);
+            --text-primary: #fff0f6;
+            --text-secondary: #d8b4c4;
+            --border-color: rgba(240, 101, 149, 0.25);
+            --glow-shadow: 0 10px 30px -5px rgba(230, 73, 128, 0.28);
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            transition: background-color 0.35s ease, color 0.35s ease;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--glow-shadow);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.35s ease, border-color 0.35s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .glass-nav {
+            background: var(--bg-nav);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .text-sec {
+            color: var(--text-secondary);
+        }
+
+        /* Decorative Background Blobs */
+        .bg-blob {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(90px);
+            z-index: -1;
+            opacity: 0.45;
+            pointer-events: none;
+            transition: background 0.5s ease;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-main);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--pink-400);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--pink-600);
+        }
+    </style>
+</head>
+<body data-theme="pastel" class="antialiased selection:bg-pinktheme-500 selection:text-white">
+
+    <!-- Decorative Ambient Blobs -->
+    <div class="bg-blob w-96 h-96 bg-pinktheme-300 top-[-6rem] left-[-6rem]"></div>
+    <div class="bg-blob w-[28rem] h-[28rem] bg-pinktheme-400 bottom-[10%] right-[-8rem]"></div>
+    <div class="bg-blob w-72 h-72 bg-pinktheme-200 top-[45%] left-[25%]"></div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2.5 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                
+                <!-- Brand Logo -->
+                <a href="#beranda" onclick="playClick()" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-tr from-pinktheme-600 to-pinktheme-400 flex items-center justify-center text-white font-display font-extrabold text-xl shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight bg-gradient-to-r from-pinktheme-600 to-pinktheme-400 bg-clip-text text-transparent">
+                            Dias XD
+                        </span>
+                        <span class="hidden sm:inline-block ml-1.5 text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full bg-pinktheme-500/15 text-pinktheme-600">
+                            Official
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2">
+                    <a href="#beranda" onclick="playClick()" class="px-3.5 py-2 rounded-xl text-sm font-semibold hover:bg-pinktheme-500/10 hover:text-pinktheme-600 transition-colors">Beranda</a>
+                    <a href="#jadwal" onclick="playClick()" class="px-3.5 py-2 rounded-xl text-sm font-semibold hover:bg-pinktheme-500/10 hover:text-pinktheme-600 transition-colors">Jadwal Stream</a>
+                    <a href="#berita" onclick="playClick()" class="px-3.5 py-2 rounded-xl text-sm font-semibold hover:bg-pinktheme-500/10 hover:text-pinktheme-600 transition-colors">Berita & Update</a>
+                    <a href="#tentang" onclick="playClick()" class="px-3.5 py-2 rounded-xl text-sm font-semibold hover:bg-pinktheme-500/10 hover:text-pinktheme-600 transition-colors">Tentang & Gear</a>
+                </nav>
+
+                <!-- Right Action Buttons -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Settings Trigger -->
+                    <button onclick="openModal('settings-modal'); playClick();" title="Pengaturan Tampilan & Zona Waktu" class="p-2.5 sm:px-3.5 sm:py-2 rounded-xl glass-card hover:bg-pinktheme-500/15 text-pinktheme-600 font-semibold text-sm flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span class="hidden lg:inline">Pengaturan</span>
+                    </button>
+
+                    <!-- Admin Login / Status Button -->
+                    <button id="nav-admin-btn" onclick="handleAdminNavClick(); playClick();" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-gradient-to-r from-pinktheme-600 to-pinktheme-500 hover:from-pinktheme-700 hover:to-pinktheme-600 text-white font-semibold text-xs sm:text-sm shadow-md flex items-center gap-2 transition-all cursor-pointer">
+                        <i id="nav-admin-icon" class="fa-solid fa-lock"></i>
+                        <span id="nav-admin-text">Admin Login</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu(); playClick();" class="md:hidden p-2.5 rounded-xl glass-card text-pinktheme-600">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-pinktheme-500/15 px-4 pt-3 pb-5 space-y-2">
+            <a href="#beranda" onclick="toggleMobileMenu(); playClick();" class="block px-4 py-2.5 rounded-xl font-semibold hover:bg-pinktheme-500/10">Beranda</a>
+            <a href="#jadwal" onclick="toggleMobileMenu(); playClick();" class="block px-4 py-2.5 rounded-xl font-semibold hover:bg-pinktheme-500/10">Jadwal Stream</a>
+            <a href="#berita" onclick="toggleMobileMenu(); playClick();" class="block px-4 py-2.5 rounded-xl font-semibold hover:bg-pinktheme-500/10">Berita & Update</a>
+            <a href="#tentang" onclick="toggleMobileMenu(); playClick();" class="block px-4 py-2.5 rounded-xl font-semibold hover:bg-pinktheme-500/10">Tentang & Gear</a>
+        </div>
+    </header>
+
+    <!-- ==================== ADMIN CONTROL BAR (VISIBLE ONLY WHEN ADMIN LOGGED IN) ==================== -->
+    <div id="admin-banner" class="hidden bg-gradient-to-r from-pinktheme-700 via-pinktheme-600 to-pinktheme-500 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5 text-sm font-semibold">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-300 animate-ping"></span>
+                <span>Mode Admin Aktif — Halo, Dias XD! Kamu bisa upload berita, ubah status live, dan edit jadwal.</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <button onclick="toggleLiveStatus(); playClick();" class="px-3 py-1.5 rounded-lg bg-white/20 hover:bg-white/30 text-xs font-bold backdrop-blur-sm transition flex items-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-tower-broadcast"></i>
+                    <span>Ubah Status Live</span>
+                </button>
+                <a href="#berita" onclick="openAdminUploadBox(); playClick();" class="px-3 py-1.5 rounded-lg bg-white text-pinktheme-700 hover:bg-pink-50 text-xs font-bold shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Tulis Berita Baru</span>
+                </a>
+                <button onclick="logoutAdmin(); playClick();" class="px-3 py-1.5 rounded-lg bg-black/25 hover:bg-black/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Keluar</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-20 sm:space-y-28">
+
+        <!-- 1. HERO SECTION -->
+        <section id="beranda" class="pt-2 sm:pt-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-10 lg:p-14 relative overflow-hidden">
+                <!-- Decorative subtle grid pattern -->
+                <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(var(--pink-600) 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+                    <!-- Left Hero Text -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <!-- Dynamic Live Status Pill -->
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-pinktheme-500/15 border border-pinktheme-500/30">
+                            <span id="live-dot" class="w-3 h-3 rounded-full bg-rose-500 animate-pulse"></span>
+                            <span id="live-status-text" class="text-xs sm:text-sm font-bold text-pinktheme-600 tracking-wide">
+                                SEDANG LIVE • Valorant & Ngobrol Santai!
+                            </span>
+                        </div>
+
+                        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-tight">
+                            Selamat Datang di Dunia <br class="hidden sm:inline">
+                            <span class="bg-gradient-to-r from-pinktheme-600 via-pinktheme-500 to-pinktheme-400 bg-clip-text text-transparent">
+                                Dias XD! ✨
+                            </span>
+                        </h1>
+
+                        <p class="text-sec text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            Content Creator, Gaming Streamer, & Entertainer. Tempat kumpulnya keseruan mabar, tantangan kocak, dan update eksklusif langsung dari markas pink Dias XD!
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                            <a href="#jadwal" onclick="playClick()" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-pinktheme-600 to-pinktheme-500 hover:from-pinktheme-700 hover:to-pinktheme-600 text-white font-bold text-sm sm:text-base shadow-lg shadow-pinktheme-500/30 flex items-center gap-2.5 transition-all">
+                                <i class="fa-regular fa-calendar-check text-lg"></i>
+                                <span>Lihat Jadwal Stream</span>
+                            </a>
+                            <button onclick="openModal('community-modal'); playClick();" class="px-6 py-3.5 rounded-2xl glass-card hover:bg-pinktheme-500/15 font-bold text-sm sm:text-base flex items-center gap-2.5 transition-all cursor-pointer">
+                                <i class="fa-brands fa-discord text-pinktheme-600 text-lg"></i>
+                                <span>Gabung Komunitas</span>
+                            </button>
+                        </div>
+
+                        <!-- Social Media Quick Bar -->
+                        <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-sec mr-1">Ikuti Dias XD:</span>
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" onclick="playClick()" class="w-10 h-10 rounded-xl glass-card flex items-center justify-center text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white transition-all" title="YouTube Dias XD">
+                                <i class="fa-brands fa-youtube text-lg"></i>
+                            </a>
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" onclick="playClick()" class="w-10 h-10 rounded-xl glass-card flex items-center justify-center text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white transition-all" title="TikTok Dias XD">
+                                <i class="fa-brands fa-tiktok text-lg"></i>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" onclick="playClick()" class="w-10 h-10 rounded-xl glass-card flex items-center justify-center text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white transition-all" title="Instagram Dias XD">
+                                <i class="fa-brands fa-instagram text-lg"></i>
+                            </a>
+                            <a href="https://discord.com" target="_blank" rel="noopener noreferrer" onclick="playClick()" class="w-10 h-10 rounded-xl glass-card flex items-center justify-center text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white transition-all" title="Discord Server">
+                                <i class="fa-brands fa-discord text-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Mascot / Avatar Showcase -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-64 h-64 sm:w-80 sm:h-80 animate-float">
+                            <!-- Glowing Ring -->
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-pinktheme-600 via-pinktheme-400 to-pinktheme-200 blur-xl opacity-60"></div>
+                            
+                            <!-- Avatar Container with Custom SVG Gaming Mascot -->
+                            <div class="relative w-full h-full rounded-full glass-card p-3 flex items-center justify-center overflow-hidden border-2 border-pinktheme-400/50">
+                                <svg viewBox="0 0 300 300" class="w-full h-full rounded-full bg-gradient-to-b from-pinktheme-200 to-pinktheme-400">
+                                    <!-- Background Sparkles -->
+                                    <circle cx="55" cy="75" r="5" fill="#ffffff" opacity="0.8"/>
+                                    <circle cx="245" cy="90" r="7" fill="#ffffff" opacity="0.7"/>
+                                    <circle cx="230" cy="220" r="4" fill="#ffffff" opacity="0.9"/>
+                                    <path d="M65 200 L70 212 L82 217 L70 222 L65 234 L60 222 L48 217 L60 212 Z" fill="#ffffff" opacity="0.85"/>
+                                    
+                                    <!-- Hoodie / Shoulders -->
+                                    <path d="M60 290 C60 225, 240 225, 240 290 Z" fill="#be1247"/>
+                                    <path d="M95 290 C95 240, 205 240, 205 290 Z" fill="#f43f72"/>
+                                    
+                                    <!-- Neck & Face -->
+                                    <rect x="132" y="185" width="36" height="45" rx="15" fill="#ffe0d6"/>
+                                    <path d="M95 130 C95 75, 205 75, 205 130 C205 185, 180 205, 150 205 C120 205, 95 185, 95 130 Z" fill="#ffebe4"/>
+                                    
+                                    <!-- Stylish Hair -->
+                                    <path d="M85 135 C80 65, 220 65, 215 135 C210 105, 185 95, 150 105 C125 95, 95 110, 85 135 Z" fill="#2d141e"/>
+                                    <path d="M110 92 L135 122 L150 98 L170 120 L195 95" fill="#2d141e"/>
+                                    
+                                    <!-- Cute Blush -->
+                                    <ellipse cx="115" cy="158" rx="10" ry="5" fill="#fb7196" opacity="0.5"/>
+                                    <ellipse cx="185" cy="158" rx="10" ry="5" fill="#fb7196" opacity="0.5"/>
+                                    
+                                    <!-- Expressive Eyes -->
+                                    <circle cx="122" cy="142" r="8" fill="#2d141e"/>
+                                    <circle cx="125" cy="139" r="3" fill="#ffffff"/>
+                                    <circle cx="178" cy="142" r="8" fill="#2d141e"/>
+                                    <circle cx="181" cy="139" r="3" fill="#ffffff"/>
+                                    
+                                    <!-- Happy Smile -->
+                                    <path d="M138 168 Q150 182 162 168" stroke="#e11d58" stroke-width="4" stroke-linecap="round" fill="none"/>
+                                    
+                                    <!-- Pink Gaming Headset -->
+                                    <path d="M82 135 C82 55, 218 55, 218 135" stroke="#e11d58" stroke-width="14" stroke-linecap="round" fill="none"/>
+                                    <rect x="68" y="115" width="24" height="48" rx="12" fill="#f43f72" stroke="#ffffff" stroke-width="3"/>
+                                    <rect x="208" y="115" width="24" height="48" rx="12" fill="#f43f72" stroke="#ffffff" stroke-width="3"/>
+                                    <!-- Cat Ears on Headset -->
+                                    <polygon points="95,75 110,42 128,68" fill="#f43f72" stroke="#ffffff" stroke-width="2"/>
+                                    <polygon points="205,75 190,42 172,68" fill="#f43f72" stroke="#ffffff" stroke-width="2"/>
+                                    <!-- Mic Boom -->
+                                    <path d="M80 155 Q95 182 125 178" stroke="#2d141e" stroke-width="4" fill="none" stroke-linecap="round"/>
+                                    <circle cx="127" cy="178" r="5" fill="#e11d58"/>
+                                </svg>
+                            </div>
+
+                            <!-- Floating Stat Badges -->
+                            <div class="absolute -bottom-3 -left-3 sm:-left-6 glass-card px-4 py-2.5 rounded-2xl flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-xl bg-pinktheme-500 text-white flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-heart"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-sec font-medium">Subscribers</div>
+                                    <div class="text-sm font-extrabold font-display">245K+ XD Squad</div>
+                                </div>
+                            </div>
+
+                            <div class="absolute -top-2 -right-2 sm:-right-5 glass-card px-3.5 py-2 rounded-2xl flex items-center gap-2">
+                                <i class="fa-solid fa-fire text-pinktheme-500"></i>
+                                <span class="text-xs font-extrabold">Live 5x / Minggu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. JADWAL STREAM SECTION -->
+        <section id="jadwal" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-pinktheme-600 bg-pinktheme-500/15 px-3 py-1 rounded-full">
+                        On Air Schedule
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-3">
+                        Jadwal Live Stream Mingguan
+                    </h2>
+                    <p class="text-sec text-sm sm:text-base mt-1">
+                        Jangan sampai ketinggalan! Klik tombol <strong class="text-pinktheme-600">Ingatkan Saya</strong> agar tidak terlewat keseruannya.
+                    </p>
+                </div>
+
+                <!-- Timezone Indicator & Quick Switch -->
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <div class="glass-card px-3.5 py-2 rounded-xl flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                        <i class="fa-regular fa-clock text-pinktheme-600"></i>
+                        <span>Zona Waktu:</span>
+                        <select id="quick-timezone" onchange="changeTimezone(this.value); playClick();" class="bg-transparent font-extrabold text-pinktheme-600 focus:outline-none cursor-pointer">
+                            <option value="WIB" class="text-gray-900">WIB (UTC+7)</option>
+                            <option value="WITA" class="text-gray-900">WITA (UTC+8)</option>
+                            <option value="WIT" class="text-gray-900">WIT (UTC+9)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Schedule Grid -->
+            <div id="schedule-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- 3. BERITA & UPDATE SECTION (WITH ADMIN UPLOAD PANEL) -->
+        <section id="berita" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-pinktheme-600 bg-pinktheme-500/15 px-3 py-1 rounded-full">
+                        Dias XD Newsroom
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-3">
+                        Berita, Event & Update Terbaru
+                    </h2>
+                    <p class="text-sec text-sm sm:text-base mt-1">
+                        Info turnamen, pengumuman mabar, dan cerita di balik layar Dias XD.
+                    </p>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap items-center gap-2" id="news-filters">
+                    <button onclick="filterNews('Semua'); playClick();" data-cat="Semua" class="news-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-pinktheme-600 text-white shadow-sm transition cursor-pointer">
+                        Semua
+                    </button>
+                    <button onclick="filterNews('Pengumuman'); playClick();" data-cat="Pengumuman" class="news-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold glass-card hover:bg-pinktheme-500/15 transition cursor-pointer">
+                        Pengumuman
+                    </button>
+                    <button onclick="filterNews('Event'); playClick();" data-cat="Event" class="news-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold glass-card hover:bg-pinktheme-500/15 transition cursor-pointer">
+                        Event
+                    </button>
+                    <button onclick="filterNews('Behind the Scenes'); playClick();" data-cat="Behind the Scenes" class="news-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold glass-card hover:bg-pinktheme-500/15 transition cursor-pointer">
+                        Behind the Scenes
+                    </button>
+                </div>
+            </div>
+
+            <!-- LOCKED / ADMIN-ONLY NEWS UPLOAD PANEL -->
+            <!-- For regular visitors, shows a sleek discreet lock notice. For logged-in Admin, reveals the full Upload Form! -->
+            <div id="admin-upload-wrapper">
+                <!-- Visitor Locked Bar -->
+                <div id="visitor-lock-notice" class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 border-dashed border-2 border-pinktheme-400/40">
+                    <div class="flex items-center gap-3.5 text-center sm:text-left">
+                        <div class="w-11 h-11 rounded-2xl bg-pinktheme-500/15 text-pinktheme-600 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-sm sm:text-base">Panel Publikasi Berita Terkunci</h3>
+                            <p class="text-xs sm:text-sm text-sec">Hanya Admin Dias XD yang memiliki akses untuk mengunggah atau mengelola artikel berita.</p>
+                        </div>
+                    </div>
+                    <button onclick="openModal('admin-login-modal'); playClick();" class="px-4 py-2.5 rounded-xl bg-pinktheme-500/15 hover:bg-pinktheme-600 text-pinktheme-600 hover:text-white font-bold text-xs sm:text-sm transition flex items-center gap-2 shrink-0 cursor-pointer">
+                        <i class="fa-solid fa-key"></i>
+                        <span>Masuk Sebagai Admin</span>
+                    </button>
+                </div>
+
+                <!-- Admin Unlocked Upload Form (Hidden by default until authenticated) -->
+                <div id="admin-upload-panel" class="hidden glass-card rounded-3xl p-6 sm:p-8 border-2 border-pinktheme-500/50 space-y-6">
+                    <div class="flex items-center justify-between border-b border-pinktheme-500/15 pb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-pinktheme-600 to-pinktheme-400 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-extrabold text-lg sm:text-xl">Upload Berita Baru (Admin Only)</h3>
+                                <p class="text-xs text-sec">Berita yang dipublikasikan akan langsung tampil di halaman utama.</p>
+                            </div>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 text-xs font-bold">
+                            <i class="fa-solid fa-circle-check mr-1"></i> Terverifikasi
+                        </span>
+                    </div>
+
+                    <form id="news-upload-form" onsubmit="handleNewsSubmit(event)" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Judul Berita *</label>
+                                <input type="text" id="news-title" required placeholder="Contoh: Turnamen Valorant XD Cup Season 3 Dibuka!" class="w-full px-4 py-3 rounded-xl bg-white/60 dark:bg-black/20 border border-pinktheme-500/25 focus:border-pinktheme-500 focus:outline-none text-sm">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Kategori *</label>
+                                    <select id="news-category" class="w-full px-4 py-3 rounded-xl bg-white/60 dark:bg-black/20 border border-pinktheme-500/25 focus:border-pinktheme-500 focus:outline-none text-sm font-semibold">
+                                        <option value="Pengumuman" class="text-gray-900">Pengumuman</option>
+                                        <option value="Event" class="text-gray-900">Event</option>
+                                        <option value="Behind the Scenes" class="text-gray-900">Behind the Scenes</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Tema Sampul Banner</label>
+                                    <select id="news-cover-preset" class="w-full px-4 py-3 rounded-xl bg-white/60 dark:bg-black/20 border border-pinktheme-500/25 focus:border-pinktheme-500 focus:outline-none text-sm font-semibold">
+                                        <option value="gaming" class="text-gray-900">🎮 Gaming & Esports Pink</option>
+                                        <option value="event" class="text-gray-900">🎉 Spesial Event & Giveaway</option>
+                                        <option value="setup" class="text-gray-900">🎙️ Setup & Behind The Scenes</option>
+                                        <option value="community" class="text-gray-900">💖 Komunitas XD Squad</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">URL Gambar Kustom (Opsional)</label>
+                                <input type="url" id="news-image-url" placeholder="https://... (Kosongkan untuk memakai banner ilustrasi otomatis)" class="w-full px-4 py-3 rounded-xl bg-white/60 dark:bg-black/20 border border-pinktheme-500/25 focus:border-pinktheme-500 focus:outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col justify-between space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Isi Berita / Pengumuman *</label>
+                                <textarea id="news-content" required rows="5" placeholder="Tulis detail lengkap berita, tanggal acara, atau pesan untuk penonton di sini..." class="w-full px-4 py-3 rounded-xl bg-white/60 dark:bg-black/20 border border-pinktheme-500/25 focus:border-pinktheme-500 focus:outline-none text-sm resize-none"></textarea>
+                            </div>
+
+                            <div class="flex items-center justify-end gap-3">
+                                <button type="reset" onclick="playClick()" class="px-5 py-3 rounded-xl glass-card font-bold text-sm hover:bg-pinktheme-500/10 transition cursor-pointer">
+                                    Reset Form
+                                </button>
+                                <button type="submit" onclick="playClick()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-pinktheme-600 to-pinktheme-500 hover:from-pinktheme-700 hover:to-pinktheme-600 text-white font-bold text-sm shadow-lg flex items-center gap-2 transition cursor-pointer">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span>Publikasikan Berita</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- News Cards Grid -->
+            <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- 4. TENTANG DIAS XD, GEAR & FAQ SECTION -->
+        <section id="tentang" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Left: Bio & Streaming Setup -->
+            <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-pinktheme-600 bg-pinktheme-500/15 px-3 py-1 rounded-full">
+                        Profil & Setup
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl mt-3">
+                        Kenalan Lebih Dekat dengan Dias XD
+                    </h2>
+                </div>
+
+                <p class="text-sec text-sm sm:text-base leading-relaxed">
+                    Halo semuanya! Aku <strong>Dias XD</strong>, kreator konten yang suka banget berbagi energi positif lewat game FPS, horor komedi, dan sesi <em>Just Chatting</em> bareng kalian. Mulai streaming sejak 2022 dengan tema khas serba pink yang bikin suasana makin ceria!
+                </p>
+
+                <!-- Gear Specs Grid -->
+                <div>
+                    <h3 class="font-bold text-sm uppercase tracking-wider text-pinktheme-600 mb-3">
+                        <i class="fa-solid fa-desktop mr-1.5"></i> Pink Battlestation & Gear
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="p-3.5 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20 flex items-center gap-3">
+                            <i class="fa-solid fa-microchip text-pinktheme-600 text-xl w-7 text-center"></i>
+                            <div>
+                                <div class="text-[11px] text-sec font-semibold">PC Rig</div>
+                                <div class="text-xs sm:text-sm font-bold">Ryzen 7 7800X3D • RTX 4070 Ti</div>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20 flex items-center gap-3">
+                            <i class="fa-solid fa-microphone-lines text-pinktheme-600 text-xl w-7 text-center"></i>
+                            <div>
+                                <div class="text-[11px] text-sec font-semibold">Audio & Mic</div>
+                                <div class="text-xs sm:text-sm font-bold">Shure SM7B Pink Edition + GoXLR</div>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20 flex items-center gap-3">
+                            <i class="fa-solid fa-keyboard text-pinktheme-600 text-xl w-7 text-center"></i>
+                            <div>
+                                <div class="text-[11px] text-sec font-semibold">Peripherals</div>
+                                <div class="text-xs sm:text-sm font-bold">Custom Mech 75% Sakura • G Pro X</div>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20 flex items-center gap-3">
+                            <i class="fa-solid fa-camera text-pinktheme-600 text-xl w-7 text-center"></i>
+                            <div>
+                                <div class="text-[11px] text-sec font-semibold">Kamera</div>
+                                <div class="text-xs sm:text-sm font-bold">Sony ZV-E10 • Sigma 16mm f/1.4</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: FAQ & Community Rules Accordion -->
+            <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-pinktheme-600 bg-pinktheme-500/15 px-3 py-1 rounded-full">
+                        FAQ & Aturan
+                    </span>
+                    <h3 class="font-display font-extrabold text-2xl mt-3">
+                        Pertanyaan Sering Diajukan
+                    </h3>
+                </div>
+
+                <div class="space-y-3" id="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="rounded-2xl border border-pinktheme-500/20 overflow-hidden">
+                        <button onclick="toggleFaq(this); playClick();" class="w-full px-4 py-3.5 text-left font-bold text-sm flex items-center justify-between hover:bg-pinktheme-500/10 transition cursor-pointer">
+                            <span>Bagaimana cara ikut mabar saat live?</span>
+                            <i class="fa-solid fa-chevron-down text-pinktheme-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="hidden px-4 pb-4 text-xs sm:text-sm text-sec leading-relaxed">
+                            Gabung ke server Discord resmi Dias XD dan ambil role <strong>Mabar Squad</strong>. Kode room atau antrian akan dibagikan langsung oleh moderator di channel khusus mabar!
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="rounded-2xl border border-pinktheme-500/20 overflow-hidden">
+                        <button onclick="toggleFaq(this); playClick();" class="w-full px-4 py-3.5 text-left font-bold text-sm flex items-center justify-between hover:bg-pinktheme-500/10 transition cursor-pointer">
+                            <span>Apakah jadwal stream bisa berubah sewaktu-waktu?</span>
+                            <i class="fa-solid fa-chevron-down text-pinktheme-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="hidden px-4 pb-4 text-xs sm:text-sm text-sec leading-relaxed">
+                            Jika ada perubahan mendadak atau stream tambahan, Admin akan langsung mengumumkannya di bagian <strong>Berita & Update</strong> di website ini serta di Instagram Story.
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="rounded-2xl border border-pinktheme-500/20 overflow-hidden">
+                        <button onclick="toggleFaq(this); playClick();" class="w-full px-4 py-3.5 text-left font-bold text-sm flex items-center justify-between hover:bg-pinktheme-500/10 transition cursor-pointer">
+                            <span>Bagaimana cara kerja sama / endorse dengan Dias XD?</span>
+                            <i class="fa-solid fa-chevron-down text-pinktheme-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="hidden px-4 pb-4 text-xs sm:text-sm text-sec leading-relaxed">
+                            Untuk kebutuhan bisnis, sponsorship, atau kolaborasi brand, silakan hubungi email manajemen resmi kami di <strong>business@diasxd.id</strong>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="glass-nav border-t border-pinktheme-500/20 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-pinktheme-600 to-pinktheme-400 flex items-center justify-center text-white font-bold">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg">Dias XD</span>
+                        <p class="text-xs text-sec">© 2026 Dias XD Official. Dibuat dengan penuh cinta & nuansa pink.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm font-semibold text-sec">
+                    <a href="#beranda" class="hover:text-pinktheme-600 transition">Beranda</a>
+                    <a href="#jadwal" class="hover:text-pinktheme-600 transition">Jadwal</a>
+                    <a href="#berita" class="hover:text-pinktheme-600 transition">Berita</a>
+                    <button onclick="openModal('settings-modal'); playClick();" class="hover:text-pinktheme-600 transition cursor-pointer">Pengaturan</button>
+                    <button onclick="handleAdminNavClick(); playClick();" class="text-pinktheme-600 hover:underline flex items-center gap-1.5 cursor-pointer">
+                        <i class="fa-solid fa-lock text-xs"></i>
+                        <span>Admin Access</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALS ==================== -->
+
+    <!-- 1. ADMIN LOGIN MODAL -->
+    <div id="admin-login-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="glass-card w-full max-w-md rounded-3xl p-6 sm:p-8 relative animate-[fadeIn_0.2s_ease-out]">
+            <button onclick="closeModal('admin-login-modal'); playClick();" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-pinktheme-500/15 text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center space-y-2 mb-6">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-pinktheme-600 to-pinktheme-400 text-white flex items-center justify-center text-2xl mx-auto shadow-lg">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <h3 class="font-display font-extrabold text-2xl">Login Admin Dias XD</h3>
+                <p class="text-xs sm:text-sm text-sec">Masukkan kata sandi admin untuk membuka akses upload berita & edit jadwal.</p>
+            </div>
+
+            <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Password / PIN Admin</label>
+                    <div class="relative">
+                        <input type="password" id="admin-password-input" required placeholder="Masukkan password admin..." class="w-full px-4 py-3 rounded-xl bg-white/70 dark:bg-black/30 border border-pinktheme-500/30 focus:border-pinktheme-500 focus:outline-none text-sm pr-11">
+                        <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3.5 top-1/2 -translate-y-1/2 text-sec hover:text-pinktheme-600 cursor-pointer">
+                            <i id="pwd-eye-icon" class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Helpful Demo Hint Box -->
+                <div class="p-3 rounded-xl bg-pinktheme-500/10 border border-pinktheme-500/25 text-xs text-sec flex items-start gap-2.5">
+                    <i class="fa-solid fa-circle-info text-pinktheme-600 mt-0.5"></i>
+                    <div>
+                        <span class="font-bold text-pinktheme-600">Info Demo Testing:</span> Gunakan password <code class="px-1.5 py-0.5 rounded bg-pinktheme-500/20 font-mono font-bold text-pinktheme-700">diasadmin123</code> atau PIN <code class="px-1.5 py-0.5 rounded bg-pinktheme-500/20 font-mono font-bold text-pinktheme-700">1234</code> untuk masuk.
+                    </div>
+                </div>
+
+                <button type="submit" onclick="playClick()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-pinktheme-600 to-pinktheme-500 hover:from-pinktheme-700 hover:to-pinktheme-600 text-white font-bold text-sm shadow-lg transition cursor-pointer">
+                    Masuk ke Dashboard Admin
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 2. SETTINGS MODAL (PENGATURAN) -->
+    <div id="settings-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="glass-card w-full max-w-lg rounded-3xl p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('settings-modal'); playClick();" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-pinktheme-500/15 text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-11 h-11 rounded-2xl bg-pinktheme-500/15 text-pinktheme-600 flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-sliders"></i>
+                </div>
+                <div>
+                    <h3 class="font-display font-extrabold text-xl sm:text-2xl">Pengaturan Website</h3>
+                    <p class="text-xs text-sec">Sesuaikan nuansa pink, zona waktu, dan preferensi kamu.</p>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Theme Selector -->
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-pinktheme-600 mb-3">
+                        <i class="fa-solid fa-palette mr-1"></i> Pilihan Nuansa Warna Pink
+                    </label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <button onclick="setTheme('pastel'); playClick();" data-theme-btn="pastel" class="theme-option-btn p-3 rounded-2xl border-2 border-pinktheme-500 bg-pink-50 text-pink-950 text-left transition flex items-center gap-3 cursor-pointer">
+                            <span class="w-6 h-6 rounded-full bg-[#f43f72] shrink-0 border-2 border-white shadow"></span>
+                            <div>
+                                <div class="text-xs font-extrabold">Soft Pink Pastel</div>
+                                <div class="text-[10px] opacity-75">Cerah & Manis</div>
+                            </div>
+                        </button>
+
+                        <button onclick="setTheme('neon'); playClick();" data-theme-btn="neon" class="theme-option-btn p-3 rounded-2xl border border-pinktheme-500/30 bg-[#130714] text-pink-100 text-left transition flex items-center gap-3 cursor-pointer">
+                            <span class="w-6 h-6 rounded-full bg-[#ec4899] shrink-0 border-2 border-pink-300 shadow"></span>
+                            <div>
+                                <div class="text-xs font-extrabold">Neon Magenta</div>
+                                <div class="text-[10px] opacity-75">Gelap & Cyberpunk</div>
+                            </div>
+                        </button>
+
+                        <button onclick="setTheme('rosegold'); playClick();" data-theme-btn="rosegold" class="theme-option-btn p-3 rounded-2xl border border-pinktheme-500/30 bg-[#fcf7f6] text-[#361d1b] text-left transition flex items-center gap-3 cursor-pointer">
+                            <span class="w-6 h-6 rounded-full bg-[#d1685c] shrink-0 border-2 border-white shadow"></span>
+                            <div>
+                                <div class="text-xs font-extrabold">Rose Gold</div>
+                                <div class="text-[10px] opacity-75">Elegan & Hangat</div>
+                            </div>
+                        </button>
+
+                        <button onclick="setTheme('darkpink'); playClick();" data-theme-btn="darkpink" class="theme-option-btn p-3 rounded-2xl border border-pinktheme-500/30 bg-[#1b1016] text-pink-50 text-left transition flex items-center gap-3 cursor-pointer">
+                            <span class="w-6 h-6 rounded-full bg-[#f06595] shrink-0 border-2 border-pink-200 shadow"></span>
+                            <div>
+                                <div class="text-xs font-extrabold">Dark Berry Pink</div>
+                                <div class="text-[10px] opacity-75">Nyaman di Mata</div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Timezone Setting -->
+                <div class="flex items-center justify-between p-4 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20">
+                    <div>
+                        <div class="text-sm font-bold">Zona Waktu Jadwal</div>
+                        <div class="text-xs text-sec">Otomatis konversi jam live stream</div>
+                    </div>
+                    <select id="settings-timezone" onchange="changeTimezone(this.value); playClick();" class="px-3.5 py-2 rounded-xl bg-white/80 dark:bg-black/30 border border-pinktheme-500/30 text-xs sm:text-sm font-bold text-pinktheme-600 focus:outline-none cursor-pointer">
+                        <option value="WIB" class="text-gray-900">WIB (Jakarta)</option>
+                        <option value="WITA" class="text-gray-900">WITA (Makassar)</option>
+                        <option value="WIT" class="text-gray-900">WIT (Jayapura)</option>
+                    </select>
+                </div>
+
+                <!-- Sound Effects Toggle -->
+                <div class="flex items-center justify-between p-4 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/20">
+                    <div>
+                        <div class="text-sm font-bold">Efek Suara Interaktif</div>
+                        <div class="text-xs text-sec">Bunyi klik lembut saat menekan tombol</div>
+                    </div>
+                    <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" id="sound-toggle" checked onchange="toggleSoundSetting(this.checked)" class="sr-only peer">
+                        <div class="w-11 h-6 bg-gray-300 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-pinktheme-600"></div>
+                    </label>
+                </div>
+
+                <!-- Reset Demo Data -->
+                <div class="pt-2 border-t border-pinktheme-500/15 flex items-center justify-between">
+                    <span class="text-xs text-sec">Ingin mengembalikan berita & jadwal awal?</span>
+                    <button onclick="resetAllDemoData(); playClick();" class="px-3.5 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-600 text-rose-600 hover:text-white text-xs font-bold transition cursor-pointer">
+                        Reset Data Default
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. READ FULL NEWS MODAL -->
+    <div id="news-detail-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/65 backdrop-blur-sm">
+        <div class="glass-card w-full max-w-2xl rounded-3xl overflow-hidden relative max-h-[90vh] flex flex-col">
+            <button onclick="closeModal('news-detail-modal'); playClick();" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/50 text-white hover:bg-pinktheme-600 flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="modal-news-banner" class="h-52 sm:h-64 w-full relative shrink-0">
+                <!-- Banner injected dynamically -->
+            </div>
+
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-4">
+                <div class="flex flex-wrap items-center gap-2.5 text-xs">
+                    <span id="modal-news-category" class="px-3 py-1 rounded-full bg-pinktheme-500/15 text-pinktheme-600 font-bold"></span>
+                    <span id="modal-news-date" class="text-sec font-medium"></span>
+                    <span class="text-sec">• Oleh <strong class="text-pinktheme-600">Dias XD</strong></span>
+                </div>
+
+                <h3 id="modal-news-title" class="font-display font-extrabold text-2xl sm:text-3xl leading-snug"></h3>
+
+                <div id="modal-news-content" class="text-sec text-sm sm:text-base leading-relaxed whitespace-pre-line pt-2 border-t border-pinktheme-500/15"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. EDIT SCHEDULE MODAL (ADMIN ONLY) -->
+    <div id="edit-schedule-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="glass-card w-full max-w-md rounded-3xl p-6 sm:p-8 relative">
+            <button onclick="closeModal('edit-schedule-modal'); playClick();" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-pinktheme-500/15 text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h3 class="font-display font-extrabold text-xl mb-1">Edit Jadwal Stream</h3>
+            <p id="edit-sched-day-label" class="text-xs font-bold text-pinktheme-600 uppercase tracking-wider mb-5"></p>
+
+            <form onsubmit="saveScheduleEdit(event)" class="space-y-4">
+                <input type="hidden" id="edit-sched-id">
+                <div>
+                    <label class="block text-xs font-bold uppercase mb-1">Judul / Game Stream</label>
+                    <input type="text" id="edit-sched-title" required class="w-full px-4 py-2.5 rounded-xl bg-white/70 dark:bg-black/30 border border-pinktheme-500/30 text-sm focus:outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold uppercase mb-1">Jam Mulai (WIB)</label>
+                        <input type="time" id="edit-sched-time" required class="w-full px-4 py-2.5 rounded-xl bg-white/70 dark:bg-black/30 border border-pinktheme-500/30 text-sm focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase mb-1">Platform</label>
+                        <select id="edit-sched-platform" class="w-full px-4 py-2.5 rounded-xl bg-white/70 dark:bg-black/30 border border-pinktheme-500/30 text-sm focus:outline-none">
+                            <option value="YouTube Live" class="text-gray-900">YouTube Live</option>
+                            <option value="TikTok Live" class="text-gray-900">TikTok Live</option>
+                            <option value="YouTube & TikTok" class="text-gray-900">YouTube & TikTok</option>
+                            <option value="Off Stream" class="text-gray-900">Libur / Off Stream</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" onclick="playClick()" class="w-full py-3 rounded-xl bg-pinktheme-600 hover:bg-pinktheme-700 text-white font-bold text-sm shadow-md transition cursor-pointer">
+                    Simpan Perubahan Jadwal
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 5. COMMUNITY MODAL -->
+    <div id="community-modal" class="fixed inset-0 z-[80] hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="glass-card w-full max-w-md rounded-3xl p-6 sm:p-8 text-center relative space-y-5">
+            <button onclick="closeModal('community-modal'); playClick();" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-pinktheme-500/15 text-pinktheme-600 hover:bg-pinktheme-600 hover:text-white flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="w-16 h-16 rounded-3xl bg-gradient-to-tr from-pinktheme-600 to-pinktheme-400 text-white flex items-center justify-center text-3xl mx-auto shadow-lg">
+                <i class="fa-brands fa-discord"></i>
+            </div>
+            <div>
+                <h3 class="font-display font-extrabold text-2xl">Gabung XD Squad!</h3>
+                <p class="text-xs sm:text-sm text-sec mt-1">
+                    Masuk ke markas Discord resmi Dias XD untuk mabar bareng, ikut giveaway mingguan, dan ngobrol langsung!
+                </p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-pinktheme-500/10 border border-pinktheme-500/25 flex items-center justify-between">
+                <code class="text-xs sm:text-sm font-bold text-pinktheme-600">discord.gg/diasxd-official</code>
+                <button onclick="copyInviteLink(); playClick();" class="px-3 py-1.5 rounded-lg bg-pinktheme-600 text-white text-xs font-bold hover:bg-pinktheme-700 transition cursor-pointer">
+                    Salin Link
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // --- DEFAULT DATA ---
+        const DEFAULT_SCHEDULE = [
+            { id: 1, day: 'Senin', timeWIB: '19:30', title: 'Valorant Ranked Road to Immortal', platform: 'YouTube Live', icon: 'fa-crosshairs' },
+            { id: 2, day: 'Selasa', timeWIB: '20:00', title: 'Mabar Mobile Legends Bareng Viewers', platform: 'TikTok Live', icon: 'fa-mobile-screen-button' },
+            { id: 3, day: 'Rabu', timeWIB: '19:00', title: 'Off Stream — Editing & Istirahat', platform: 'Off Stream', icon: 'fa-mug-hot' },
+            { id: 4, day: 'Kamis', timeWIB: '20:00', title: 'Horor Malam Jumat: Uji Nyali!', platform: 'YouTube Live', icon: 'fa-ghost' },
+            { id: 5, day: 'Jumat', timeWIB: '20:30', title: 'Just Chatting, React Meme & Karaoke', platform: 'YouTube & TikTok', icon: 'fa-microphone' },
+            { id: 6, day: 'Sabtu', timeWIB: '15:00', title: 'Turnamen Fun Match XD Squad', platform: 'YouTube Live', icon: 'fa-trophy' },
+            { id: 7, day: 'Minggu', timeWIB: '19:30', title: 'Minecraft Chill Building Pink Castle', platform: 'YouTube Live', icon: 'fa-cubes' }
+        ];
+
+        const DEFAULT_NEWS = [
+            {
+                id: 101,
+                title: 'Pendaftaran Turnamen Fun Match XD Cup Season 3 Resmi Dibuka!',
+                category: 'Event',
+                date: '7 Desember 2026',
+                coverPreset: 'event',
+                imageUrl: '',
+                content: 'Halo XD Squad! Akhirnya yang ditunggu-tunggu tiba juga. Turnamen komunitas XD Cup Season 3 resmi dibuka minggu ini dengan total hadiah saldo e-wallet dan merchandise eksklusif bertema Pink Dias XD!\n\nSegera daftarkan tim kalian melalui channel pendaftaran di Discord sebelum slot penuh. Pertandingan final akan disiarkan langsung di kanal YouTube Dias XD hari Sabtu mendatang!'
+            },
+            {
+                id: 102,
+                title: 'Upgrade Setup Kamera & Lighting Baru di Studio Pink Dias XD',
+                category: 'Behind the Scenes',
+                date: '4 Desember 2026',
+                coverPreset: 'setup',
+                imageUrl: '',
+                content: 'Supaya kualitas live stream makin jernih dan nyaman ditonton, minggu ini aku baru saja merombak tata cahaya RGB pink-magenta di kamar stream dan mengganti lensa utama kamera.\n\nTerima kasih banyak atas dukungan donasi dan membership kalian semua yang bikin upgrade ini terwujud!'
+            },
+            {
+                id: 103,
+                title: 'Perubahan Jam Live Stream Khusus Hari Jumat & Sabtu',
+                category: 'Pengumuman',
+                date: '1 Desember 2026',
+                coverPreset: 'gaming',
+                imageUrl: '',
+                content: 'Mulai bulan Desember ini, sesi live stream hari Jumat akan dimulai pukul 20:30 WIB agar teman-teman yang baru pulang kerja atau kuliah bisa ikut meramaikan sesi Just Chatting & React Meme dari awal. Jangan lupa nyalakan lonceng pengingat di kartu jadwal ya!'
+            }
+        ];
+
+        // --- STATE MANAGEMENT ---
+        let state = {
+            isAdmin: localStorage.getItem('diasxd_is_admin') === 'true',
+            theme: localStorage.getItem('diasxd_theme') || 'pastel',
+            timezone: localStorage.getItem('diasxd_timezone') || 'WIB',
+            soundEnabled: localStorage.getItem('diasxd_sound') !== 'false',
+            isLive: localStorage.getItem('diasxd_islive') !== 'false',
+            reminders: JSON.parse(localStorage.getItem('diasxd_reminders') || '[]'),
+            schedule: JSON.parse(localStorage.getItem('diasxd_schedule') || JSON.stringify(DEFAULT_SCHEDULE)),
+            news: JSON.parse(localStorage.getItem('diasxd_news') || JSON.stringify(DEFAULT_NEWS)),
+            currentNewsFilter: 'Semua'
+        };
+
+        // --- SOUND EFFECT (TONE.JS) ---
+        let synth = null;
+        function playClick() {
+            if (!state.soundEnabled) return;
+            try {
+                if (!synth && typeof Tone !== 'undefined') {
+                    synth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.005, decay: 0.06, sustain: 0, release: 0.05 }
+                    }).toDestination();
+                    synth.volume.value = -16;
+                }
+                if (synth) {
+                    if (Tone.context.state !== 'running') Tone.start();
+                    synth.triggerAttackRelease('C6', '32n');
+                }
+            } catch (e) {
+                // Ignore audio context restrictions if not yet interacted
+            }
+        }
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            applyTheme(state.theme);
+            syncTimezoneUI();
+            document.getElementById('sound-toggle').checked = state.soundEnabled;
+            updateAdminUI();
+            updateLiveStatusUI();
+            renderSchedule();
+            renderNews();
+        });
+
+        // --- TOAST NOTIFICATIONS ---
+        function showToast(message, type = 'pink') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const iconClass = type === 'success' ? 'fa-circle-check text-emerald-500' :
+                              type === 'error' ? 'fa-circle-exclamation text-rose-500' :
+                              'fa-bell text-pinktheme-600';
+
+            toast.className = 'pointer-events-auto glass-card px-4 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 text-xs sm:text-sm font-bold transform transition-all duration-300 translate-y-4 opacity-0';
+            toast.innerHTML = `
+                <i class="fa-solid ${iconClass} text-lg shrink-0"></i>
+                <span class="flex-1">${message}</span>
+            `;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-4', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-4', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3400);
+        }
+
+        // --- THEME & SETTINGS ---
+        function setTheme(themeName) {
+            state.theme = themeName;
+            localStorage.setItem('diasxd_theme', themeName);
+            applyTheme(themeName);
+            showToast(`Tema diubah ke nuansa ${themeName.toUpperCase()} ✨`);
+        }
+
+        function applyTheme(themeName) {
+            document.body.setAttribute('data-theme', themeName);
+            document.querySelectorAll('.theme-option-btn').forEach(btn => {
+                if (btn.dataset.themeBtn === themeName) {
+                    btn.classList.add('ring-2', 'ring-pinktheme-500', 'border-pinktheme-500');
+                } else {
+                    btn.classList.remove('ring-2', 'ring-pinktheme-500', 'border-pinktheme-500');
+                }
+            });
+        }
+
+        function changeTimezone(tz) {
+            state.timezone = tz;
+            localStorage.setItem('diasxd_timezone', tz);
+            syncTimezoneUI();
+            renderSchedule();
+            showToast(`Zona waktu jadwal diatur ke ${tz}`);
+        }
+
+        function syncTimezoneUI() {
+            const qSelect = document.getElementById('quick-timezone');
+            const sSelect = document.getElementById('settings-timezone');
+            if (qSelect) qSelect.value = state.timezone;
+            if (sSelect) sSelect.value = state.timezone;
+        }
+
+        function convertTime(timeWIB, targetTz) {
+            if (!timeWIB || !timeWIB.includes(':')) return timeWIB;
+            let [h, m] = timeWIB.split(':').map(Number);
+            if (targetTz === 'WITA') h = (h + 1) % 24;
+            if (targetTz === 'WIT') h = (h + 2) % 24;
+            return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')} ${targetTz}`;
+        }
+
+        function toggleSoundSetting(enabled) {
+            state.soundEnabled = enabled;
+            localStorage.setItem('diasxd_sound', enabled);
+            if (enabled) playClick();
+        }
+
+        function resetAllDemoData() {
+            localStorage.removeItem('diasxd_schedule');
+            localStorage.removeItem('diasxd_news');
+            localStorage.removeItem('diasxd_reminders');
+            state.schedule = JSON.parse(JSON.stringify(DEFAULT_SCHEDULE));
+            state.news = JSON.parse(JSON.stringify(DEFAULT_NEWS));
+            state.reminders = [];
+            renderSchedule();
+            renderNews();
+            closeModal('settings-modal');
+            showToast('Semua data demo berhasil dikembalikan ke awal!', 'success');
+        }
+
+        // --- LIVE STATUS ---
+        function toggleLiveStatus() {
+            if (!state.isAdmin) return;
+            state.isLive = !state.isLive;
+            localStorage.setItem('diasxd_islive', state.isLive);
+            updateLiveStatusUI();
+            showToast(state.isLive ? 'Status diubah menjadi SEDANG LIVE! 🔴' : 'Status diubah menjadi OFFLINE ⚫');
+        }
+
+        function updateLiveStatusUI() {
+            const dot = document.getElementById('live-dot');
+            const text = document.getElementById('live-status-text');
+            if (state.isLive) {
+                dot.className = 'w-3 h-3 rounded-full bg-rose-500 animate-ping';
+                text.textContent = 'SEDANG LIVE • Valorant & Ngobrol Santai!';
+            } else {
+                dot.className = 'w-3 h-3 rounded-full bg-gray-400';
+                text.textContent = 'OFFLINE • Cek Jadwal Stream Berikutnya';
+            }
+        }
+
+        // --- SCHEDULE RENDERING & REMINDERS ---
+        function renderSchedule() {
+            const grid = document.getElementById('schedule-grid');
+            const daysMap = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+            const todayName = daysMap[new Date().getDay()];
+
+            grid.innerHTML = state.schedule.map(item => {
+                const isToday = item.day === todayName;
+                const isOff = item.platform === 'Off Stream';
+                const isReminded = state.reminders.includes(item.id);
+                const formattedTime = isOff ? 'Seharian' : convertTime(item.timeWIB, state.timezone);
+
+                return `
+                    <div class="glass-card rounded-3xl p-5 flex flex-col justify-between relative ${isToday ? 'ring-2 ring-pinktheme-500' : ''} ${isOff ? 'opacity-80' : ''}">
+                        ${isToday ? `<span class="absolute -top-3 right-4 px-3 py-0.5 rounded-full bg-pinktheme-600 text-white text-[10px] font-extrabold uppercase tracking-wider shadow">Hari Ini</span>` : ''}
+                        
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="font-display font-extrabold text-lg text-pinktheme-600">${item.day}</span>
+                                <div class="w-9 h-9 rounded-xl bg-pinktheme-500/15 text-pinktheme-600 flex items-center justify-center">
+                                    <i class="fa-solid ${item.icon || 'fa-gamepad'}"></i>
+                                </div>
+                            </div>
+
+                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-pinktheme-500/10 text-xs font-bold">
+                                <i class="fa-regular fa-clock text-pinktheme-600"></i>
+                                <span>${formattedTime}</span>
+                            </div>
+
+                            <h3 class="font-bold text-base leading-snug min-h-[2.75rem]">${item.title}</h3>
+                        </div>
+
+                        <div class="pt-4 mt-4 border-t border-pinktheme-500/15 flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-bold px-2.5 py-1 rounded-lg ${isOff ? 'bg-gray-500/15 text-sec' : 'bg-pinktheme-500/15 text-pinktheme-600'}">
+                                ${item.platform}
+                            </span>
+
+                            <div class="flex items-center gap-1.5">
+                                ${state.isAdmin ? `
+                                    <button onclick="openEditSchedule(${item.id}); playClick();" title="Edit Jadwal" class="w-8 h-8 rounded-xl bg-amber-500/15 text-amber-600 hover:bg-amber-500 hover:text-white flex items-center justify-center transition cursor-pointer">
+                                        <i class="fa-solid fa-pen text-xs"></i>
+                                    </button>
+                                ` : ''}
+
+                                ${!isOff ? `
+                                    <button onclick="toggleReminder(${item.id}); playClick();" class="px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition cursor-pointer ${isReminded ? 'bg-pinktheme-600 text-white shadow' : 'bg-pinktheme-500/15 text-pinktheme-600 hover:bg-pinktheme-500/25'}">
+                                        <i class="fa-${isReminded ? 'solid' : 'regular'} fa-bell"></i>
+                                        <span>${isReminded ? 'Diingatkan' : 'Ingatkan'}</span>
+                                    </button>
+                                ` : ''}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleReminder(id) {
+            const sched = state.schedule.find(s => s.id === id);
+            if (!sched) return;
+
+            if (state.reminders.includes(id)) {
+                state.reminders = state.reminders.filter(r => r !== id);
+                showToast(`Pengingat untuk hari ${sched.day} dibatalkan.`);
+            } else {
+                state.reminders.push(id);
+                showToast(`Pengingat aktif! Kamu akan diingatkan untuk stream hari ${sched.day} 🔔`, 'success');
+            }
+            localStorage.setItem('diasxd_reminders', JSON.stringify(state.reminders));
+            renderSchedule();
+        }
+
+        function openEditSchedule(id) {
+            if (!state.isAdmin) return;
+            const item = state.schedule.find(s => s.id === id);
+            if (!item) return;
+
+            document.getElementById('edit-sched-id').value = item.id;
+            document.getElementById('edit-sched-day-label').textContent = `Hari ${item.day}`;
+            document.getElementById('edit-sched-title').value = item.title;
+            document.getElementById('edit-sched-time').value = item.timeWIB;
+            document.getElementById('edit-sched-platform').value = item.platform;
+            openModal('edit-schedule-modal');
+        }
+
+        function saveScheduleEdit(e) {
+            e.preventDefault();
+            if (!state.isAdmin) return;
+
+            const id = Number(document.getElementById('edit-sched-id').value);
+            const title = document.getElementById('edit-sched-title').value.trim();
+            const timeWIB = document.getElementById('edit-sched-time').value;
+            const platform = document.getElementById('edit-sched-platform').value;
+
+            state.schedule = state.schedule.map(item =>
+                item.id === id ? { ...item, title, timeWIB, platform } : item
+            );
+            localStorage.setItem('diasxd_schedule', JSON.stringify(state.schedule));
+            renderSchedule();
+            closeModal('edit-schedule-modal');
+            showToast('Jadwal stream berhasil diperbarui!', 'success');
+        }
+
+        // --- NEWS SECTION & ADMIN UPLOAD ---
+        function getCoverVisual(preset, imageUrl, title) {
+            if (imageUrl && imageUrl.trim() !== '') {
+                return `<img src="${imageUrl}" alt="${title}" onerror="this.onerror=null;this.src='https://placehold.co/800x450/f43f72/ffffff?text=Dias+XD+News';" class="w-full h-full object-cover">`;
+            }
+
+            const presets = {
+                gaming: { grad: 'from-pinktheme-600 via-pinktheme-500 to-rose-400', icon: 'fa-gamepad' },
+                event: { grad: 'from-fuchsia-600 via-pinktheme-500 to-amber-400', icon: 'fa-trophy' },
+                setup: { grad: 'from-pinktheme-700 via-purple-600 to-pinktheme-400', icon: 'fa-headset' },
+                community: { grad: 'from-rose-500 via-pinktheme-400 to-pinktheme-300', icon: 'fa-heart' }
+            };
+            const p = presets[preset] || presets.gaming;
+
+            return `
+                <div class="w-full h-full bg-gradient-to-br ${p.grad} flex items-center justify-center relative overflow-hidden">
+                    <div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(#fff 1.5px, transparent 1.5px); background-size: 18px 18px;"></div>
+                    <i class="fa-solid ${p.icon} text-white/90 text-5xl drop-shadow-md"></i>
+                </div>
+            `;
+        }
+
+        function filterNews(category) {
+            state.currentNewsFilter = category;
+            document.querySelectorAll('.news-filter-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = 'news-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-pinktheme-600 text-white shadow-sm transition cursor-pointer';
+                } else {
+                    btn.className = 'news-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold glass-card hover:bg-pinktheme-500/15 transition cursor-pointer';
+                }
+            });
+            renderNews();
+        }
+
+        function renderNews() {
+            const grid = document.getElementById('news-grid');
+            const filtered = state.currentNewsFilter === 'Semua'
+                ? state.news
+                : state.news.filter(n => n.category === state.currentNewsFilter);
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full glass-card rounded-3xl p-10 text-center space-y-2">
+                        <i class="fa-regular fa-newspaper text-4xl text-pinktheme-500"></i>
+                        <h3 class="font-bold text-lg">Belum ada berita di kategori ini</h3>
+                        <p class="text-sm text-sec">Silakan pilih kategori lain untuk melihat update terbaru dari Dias XD.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(post => `
+                <article class="glass-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="h-44 w-full overflow-hidden relative">
+                            ${getCoverVisual(post.coverPreset, post.imageUrl, post.title)}
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/55 backdrop-blur-md text-white text-[11px] font-bold">
+                                ${post.category}
+                            </span>
+                            ${state.isAdmin ? `
+                                <button onclick="deleteNewsPost(${post.id}); playClick();" title="Hapus Berita (Admin)" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-rose-600 hover:bg-rose-700 text-white flex items-center justify-center shadow-md transition cursor-pointer">
+                                    <i class="fa-solid fa-trash-can text-xs"></i>
+                                </button>
+                            ` : ''}
+                        </div>
+
+                        <div class="p-6 space-y-2.5">
+                            <div class="text-xs text-sec font-semibold flex items-center gap-2">
+                                <i class="fa-regular fa-calendar text-pinktheme-600"></i>
+                                <span>${post.date}</span>
+                            </div>
+                            <h3 class="font-display font-extrabold text-lg sm:text-xl leading-snug group-hover:text-pinktheme-600 transition-colors line-clamp-2">
+                                ${post.title}
+                            </h3>
+                            <p class="text-sec text-xs sm:text-sm line-clamp-3 leading-relaxed">
+                                ${post.content}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button onclick="openNewsDetail(${post.id}); playClick();" class="w-full py-2.5 rounded-xl bg-pinktheme-500/15 hover:bg-pinktheme-600 text-pinktheme-600 hover:text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Baca Selengkapnya</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function handleNewsSubmit(e) {
+            e.preventDefault();
+            if (!state.isAdmin) {
+                showToast('Akses ditolak! Hanya Admin yang bisa mengunggah berita.', 'error');
+                return;
+            }
+
+            const title = document.getElementById('news-title').value.trim();
+            const category = document.getElementById('news-category').value;
+            const coverPreset = document.getElementById('news-cover-preset').value;
+            const imageUrl = document.getElementById('news-image-url').value.trim();
+            const content = document.getElementById('news-content').value.trim();
+
+            const now = new Date();
+            const months = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+            const dateStr = `${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
+
+            const newPost = {
+                id: Date.now(),
+                title,
+                category,
+                date: dateStr,
+                coverPreset,
+                imageUrl,
+                content
+            };
+
+            state.news.unshift(newPost);
+            localStorage.setItem('diasxd_news', JSON.stringify(state.news));
+            e.target.reset();
+            filterNews('Semua');
+            showToast('Berita baru berhasil dipublikasikan! 🎉', 'success');
+        }
+
+        function deleteNewsPost(id) {
+            if (!state.isAdmin) return;
+            state.news = state.news.filter(n => n.id !== id);
+            localStorage.setItem('diasxd_news', JSON.stringify(state.news));
+            renderNews();
+            showToast('Artikel berita telah dihapus.');
+        }
+
+        function openNewsDetail(id) {
+            const post = state.news.find(n => n.id === id);
+            if (!post) return;
+
+            document.getElementById('modal-news-banner').innerHTML = getCoverVisual(post.coverPreset, post.imageUrl, post.title);
+            document.getElementById('modal-news-category').textContent = post.category;
+            document.getElementById('modal-news-date').textContent = post.date;
+            document.getElementById('modal-news-title').textContent = post.title;
+            document.getElementById('modal-news-content').textContent = post.content;
+
+            openModal('news-detail-modal');
+        }
+
+        // --- ADMIN AUTHENTICATION & ACCESS CONTROL ---
+        function handleAdminNavClick() {
+            if (state.isAdmin) {
+                const panel = document.getElementById('admin-upload-panel');
+                panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                showToast('Kamu sudah masuk sebagai Admin Dias XD.');
+            } else {
+                openModal('admin-login-modal');
+            }
+        }
+
+        function openAdminUploadBox() {
+            const panel = document.getElementById('admin-upload-panel');
+            if (panel) {
+                panel.classList.remove('hidden');
+                setTimeout(() => document.getElementById('news-title').focus(), 300);
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const pwdInput = document.getElementById('admin-password-input').value.trim();
+
+            if (pwdInput === 'diasadmin123' || pwdInput === '1234') {
+                state.isAdmin = true;
+                localStorage.setItem('diasxd_is_admin', 'true');
+                document.getElementById('admin-password-input').value = '';
+                closeModal('admin-login-modal');
+                updateAdminUI();
+                renderSchedule();
+                renderNews();
+                showToast('Selamat datang kembali, Admin Dias XD! Akses terbuka.', 'success');
+            } else {
+                showToast('Password salah! Cek petunjuk demo di kotak login.', 'error');
+            }
+        }
+
+        function logoutAdmin() {
+            state.isAdmin = false;
+            localStorage.setItem('diasxd_is_admin', 'false');
+            updateAdminUI();
+            renderSchedule();
+            renderNews();
+            showToast('Berhasil keluar dari Mode Admin.');
+        }
+
+        function updateAdminUI() {
+            const adminBanner = document.getElementById('admin-banner');
+            const visitorNotice = document.getElementById('visitor-lock-notice');
+            const uploadPanel = document.getElementById('admin-upload-panel');
+            const navBtnText = document.getElementById('nav-admin-text');
+            const navBtnIcon = document.getElementById('nav-admin-icon');
+
+            if (state.isAdmin) {
+                adminBanner.classList.remove('hidden');
+                visitorNotice.classList.add('hidden');
+                uploadPanel.classList.remove('hidden');
+                navBtnText.textContent = 'Admin Aktif';
+                navBtnIcon.className = 'fa-solid fa-unlock';
+            } else {
+                adminBanner.classList.add('hidden');
+                visitorNotice.classList.remove('hidden');
+                uploadPanel.classList.add('hidden');
+                navBtnText.textContent = 'Admin Login';
+                navBtnIcon.className = 'fa-solid fa-lock';
+            }
+        }
+
+        function togglePasswordVisibility() {
+            const input = document.getElementById('admin-password-input');
+            const icon = document.getElementById('pwd-eye-icon');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fa-regular fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fa-regular fa-eye';
+            }
+        }
+
+        // --- UI HELPERS (MODALS, ACCORDION, COPY) ---
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            icon.className = menu.classList.contains('hidden') ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+        }
+
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        function copyInviteLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'https://discord.gg/diasxd-official';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Link undangan Discord berhasil disalin!', 'success');
+        }
+
+        // Close modal on backdrop click
+        window.addEventListener('click', (e) => {
+            ['admin-login-modal', 'settings-modal', 'news-detail-modal', 'edit-schedule-modal', 'community-modal'].forEach(id => {
+                const modal = document.getElementById(id);
+                if (e.target === modal) closeModal(id);
+            });
+        });
+    </script>
+</body>
+</html>
